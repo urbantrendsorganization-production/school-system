@@ -1,0 +1,29 @@
+### Python / Django ###
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.sqlite3
+backend/staticfiles/
+backend/media/
+backend/.env
+
+### Node / Next.js ###
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+### Editor / OS ###
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+### Env ###
+.env
+.env.*
+!.env.example
